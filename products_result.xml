@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <item>
+    <name>Молоко Простоквашино</name>
+    <price>89.9</price>
+    <store>Пятёрочка</store>
+    <in_stock>true</in_stock>
+  </item>
+  <item>
+    <name>Хлеб Бородинский</name>
+    <price>45</price>
+    <store>Магнит</store>
+    <in_stock>false</in_stock>
+  </item>
+  <item>
+    <name>Сыр Российский</name>
+    <price>549.5</price>
+    <store>Лента</store>
+    <in_stock>true</in_stock>
+  </item>
+</root>
